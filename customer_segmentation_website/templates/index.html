@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Customer Segmentation System using K-Means Clustering">
+  <title>Customer Segmentation | AI Mini Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">CS</span><span>Customer<span class="cyan">AI</span></span></a>
+    <nav id="mainNav">
+      <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+      <a href="#project" data-en="Project" data-ta="திட்டம்">Project</a>
+      <a href="#workspace" data-en="Dashboard" data-ta="டாஷ்போர்டு">Dashboard</a>
+      <a href="#about" data-en="About" data-ta="பற்றி">About</a>
+      <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <select id="languageSelect" aria-label="Choose language"><option value="en">English</option><option value="ta">தமிழ்</option></select>
+      <a class="admin-link" href="#admin" data-en="Admin" data-ta="நிர்வாகி">Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-en="ARTIFICIAL INTELLIGENCE · MINI PROJECT" data-ta="செயற்கை நுண்ணறிவு · சிறு திட்டம்">ARTIFICIAL INTELLIGENCE · MINI PROJECT</span></div>
+        <h1 data-en="Understand customers. <span class='cyan'>Create smarter</span> segments." data-ta="வாடிக்கையாளர்களைப் புரிந்துகொண்டு <span class='cyan'>சிறந்த பிரிவுகளை</span> உருவாக்குங்கள்.">Understand customers. <span class="cyan">Create smarter</span> segments.</h1>
+        <p data-en="An AI-powered customer segmentation platform that groups customers by age, annual income and spending behaviour using K-Means clustering." data-ta="வயது, ஆண்டு வருமானம் மற்றும் செலவழிக்கும் பழக்கத்தின் அடிப்படையில் K-Means முறையைப் பயன்படுத்தி வாடிக்கையாளர்களைப் பிரிக்கும் AI தளம்.">An AI-powered customer segmentation platform that groups customers by age, annual income and spending behaviour using K-Means clustering.</p>
+        <div class="hero-buttons"><a class="btn primary" href="#workspace" data-en="Get Started →" data-ta="தொடங்குங்கள் →">Get Started →</a><a class="btn secondary" href="#project" data-en="Explore project" data-ta="திட்டத்தைப் பார்க்க">Explore project</a></div>
+        <div class="hero-note"><span class="note-icon">✦</span><span data-en="Real clustering · Your CSV · Five customer groups" data-ta="உண்மையான குழுவாக்கம் · உங்கள் CSV · ஐந்து வாடிக்கையாளர் குழுக்கள்">Real clustering · Your CSV · Five customer groups</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="visual-card">
+          <div class="visual-head"><span data-en="SEGMENT OVERVIEW" data-ta="பிரிவு கண்ணோட்டம்">SEGMENT OVERVIEW</span><span class="live-dot">LIVE</span></div>
+          <div class="mini-chart">
+            <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span><span class="dot d5"></span><span class="dot d6"></span><span class="dot d7"></span><span class="dot d8"></span><span class="dot d9"></span><span class="dot d10"></span><span class="dot d11"></span><span class="dot d12"></span><span class="dot d13"></span><span class="dot d14"></span><span class="dot d15"></span><span class="dot d16"></span>
+          </div>
+          <div class="visual-legend"><span><i class="c1"></i>Cluster 1</span><span><i class="c2"></i>Cluster 2</span><span><i class="c3"></i>Cluster 3</span><span><i class="c4"></i>Cluster 4</span><span><i class="c5"></i>Cluster 5</span></div>
+          <div class="visual-foot"><strong>K-Means</strong><span data-en="Machine learning model" data-ta="இயந்திரக் கற்றல் மாதிரி">Machine learning model</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-strip" id="project">
+      <div class="section-heading"><div class="eyebrow">01 / PROJECT OVERVIEW</div><h2 data-en="What is customer segmentation?" data-ta="வாடிக்கையாளர் பிரிவாக்கம் என்றால் என்ன?">What is customer segmentation?</h2><p data-en="Customer segmentation divides customers into groups with similar characteristics so businesses can understand behaviour and plan relevant offers." data-ta="ஒரே மாதிரியான பண்புகளைக் கொண்ட வாடிக்கையாளர்களை குழுக்களாகப் பிரித்து, அவர்களின் நடத்தையைப் புரிந்து பொருத்தமான சலுகைகளைத் திட்டமிடுவது வாடிக்கையாளர் பிரிவாக்கம் ஆகும்.">Customer segmentation divides customers into groups with similar characteristics so businesses can understand behaviour and plan relevant offers.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">◎</div><h3 data-en="Discover patterns" data-ta="முறைகளைக் கண்டறிதல்">Discover patterns</h3><p data-en="Explore customer similarities across age, income and spending score." data-ta="வயது, வருமானம் மற்றும் செலவுக் குறியீட்டின் ஒற்றுமைகளை ஆராயுங்கள்.">Explore customer similarities across age, income and spending score.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3 data-en="K-Means clustering" data-ta="K-Means குழுவாக்கம்">K-Means clustering</h3><p data-en="Standardize numeric features and group records into five clusters." data-ta="எண் அம்சங்களை ஒரே அளவுக்கு மாற்றி ஐந்து குழுக்களாகப் பிரிக்கவும்.">Standardize numeric features and group records into five clusters.</p></article>
+        <article class="feature-card"><div class="feature-icon">↗</div><h3 data-en="Actionable insights" data-ta="பயனுள்ள தகவல்கள்">Actionable insights</h3><p data-en="Use cluster averages to inform targeted marketing ideas." data-ta="குழுக்களின் சராசரிகளைப் பயன்படுத்தி இலக்கு சந்தைப்படுத்தல் யோசனைகளை உருவாக்குங்கள்.">Use cluster averages to inform targeted marketing ideas.</p></article>
+      </div>
+    </section>
+
+    <section class="section workspace" id="workspace">
+      <div class="section-heading"><div class="eyebrow">02 / LIVE ANALYSIS</div><h2 data-en="Customer analytics dashboard" data-ta="வாடிக்கையாளர் பகுப்பாய்வு டாஷ்போர்டு">Customer analytics dashboard</h2><p data-en="Upload a CSV containing the required columns to run the actual machine-learning model." data-ta="உண்மையான இயந்திரக் கற்றல் மாதிரியை இயக்க தேவையான நெடுவரிசைகளைக் கொண்ட CSV கோப்பைப் பதிவேற்றவும்.">Upload a CSV containing the required columns to run the actual machine-learning model.</p></div>
+      <div class="upload-panel">
+        <div class="upload-copy"><div class="upload-icon">⇧</div><div><h3 data-en="Upload customer dataset" data-ta="வாடிக்கையாளர் தரவுத்தொகுப்பைப் பதிவேற்றவும்">Upload customer dataset</h3><p data-en="CSV file · Maximum 10 MB" data-ta="CSV கோப்பு · அதிகபட்சம் 10 MB">CSV file · Maximum 10 MB</p></div></div>
+        <div class="upload-controls"><label class="file-button" for="csvFile" data-en="Choose CSV" data-ta="CSV தேர்வு">Choose CSV</label><input id="csvFile" type="file" accept=".csv,text/csv"><button id="runBtn" class="btn primary" disabled data-en="Run clustering →" data-ta="குழுவாக்கத்தை இயக்கு →">Run clustering →</button></div>
+        <div class="required-hint" data-en="Required columns: Age, Annual Income (k$), Spending Score (1-100)" data-ta="தேவையான நெடுவரிசைகள்: Age, Annual Income (k$), Spending Score (1-100)">Required columns: Age, Annual Income (k$), Spending Score (1-100)</div>
+        <div id="fileName" class="file-name" aria-live="polite"></div>
+      </div>
+      <div id="status" class="status" role="status"></div>
+      <div id="results" class="results hidden">
+        <div class="stats-grid">
+          <div class="stat-card"><span data-en="TOTAL CUSTOMERS" data-ta="மொத்த வாடிக்கையாளர்கள்">TOTAL CUSTOMERS</span><strong id="totalCustomers">—</strong><small data-en="Valid records analysed" data-ta="பகுப்பாய்வு செய்யப்பட்ட பதிவுகள்">Valid records analysed</small></div>
+          <div class="stat-card"><span data-en="CUSTOMER CLUSTERS" data-ta="வாடிக்கையாளர் குழுக்கள்">CUSTOMER CLUSTERS</span><strong id="clusterCount">5</strong><small data-en="K-Means groups" data-ta="K-Means குழுக்கள்">K-Means groups</small></div>
+          <div class="stat-card"><span data-en="AVG. ANNUAL INCOME" data-ta="சராசரி ஆண்டு வருமானம்">AVG. ANNUAL INCOME</span><strong id="avgIncome">—</strong><small>k$</small></div>
+          <div class="stat-card"><span data-en="AVG. SPENDING SCORE" data-ta="சராசரி செலவுக் குறியீடு">AVG. SPENDING SCORE</span><strong id="avgSpending">—</strong><small data-en="Out of 100" data-ta="100-இல்">Out of 100</small></div>
+        </div>
+        <div class="charts-grid">
+          <article class="chart-card wide"><div class="card-heading"><div><span class="eyebrow">VISUAL ANALYSIS</span><h3 data-en="Income vs spending" data-ta="வருமானம் மற்றும் செலவு">Income vs spending</h3></div><span class="chart-tag">SCATTER</span></div><canvas id="scatterChart"></canvas></article>
+          <article class="chart-card"><div class="card-heading"><div><span class="eyebrow">CUSTOMER MIX</span><h3 data-en="Cluster distribution" data-ta="குழு விநியோகம்">Cluster distribution</h3></div></div><canvas id="distributionChart"></canvas></article>
+        </div>
+        <article class="table-card"><div class="card-heading"><div><span class="eyebrow">SEGMENT DETAILS</span><h3 data-en="Five customer groups" data-ta="ஐந்து வாடிக்கையாளர் குழுக்கள்">Five customer groups</h3></div></div><div class="table-wrap"><table><thead><tr><th>Cluster</th><th>Customers</th><th>Avg. age</th><th>Avg. income (k$)</th><th>Avg. spending</th><th>Insight</th></tr></thead><tbody id="clusterRows"></tbody></table></div></article>
+        <article class="table-card"><div class="card-heading"><div><span class="eyebrow">DATA PREVIEW</span><h3 data-en="Customer records" data-ta="வாடிக்கையாளர் பதிவுகள்">Customer records</h3></div><span class="muted" data-en="First 100 valid rows" data-ta="முதல் 100 சரியான வரிசைகள்">First 100 valid rows</span></div><div class="table-wrap"><table><thead><tr><th>Age</th><th>Annual income (k$)</th><th>Spending score</th><th>Cluster</th></tr></thead><tbody id="previewRows"></tbody></table></div></article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><div class="eyebrow">03 / ABOUT THE PROJECT</div><h2 data-en="Project methodology" data-ta="திட்ட செயல்முறை">Project methodology</h2></div>
+      <div class="method-grid">
+        <div class="method-card"><span>01</span><h3 data-en="Problem statement" data-ta="சிக்கல் விளக்கம்">Problem statement</h3><p data-en="Businesses may find it difficult to identify customer groups from large datasets using manual analysis." data-ta="பெரிய தரவுத்தொகுப்புகளில் இருந்து வாடிக்கையாளர் குழுக்களை கைமுறையாகக் கண்டறிவது நிறுவனங்களுக்கு கடினமாக இருக்கலாம்.">Businesses may find it difficult to identify customer groups from large datasets using manual analysis.</p></div>
+        <div class="method-card"><span>02</span><h3 data-en="Objective" data-ta="நோக்கம்">Objective</h3><p data-en="Apply K-Means clustering to group customers using age, annual income and spending score." data-ta="வயது, ஆண்டு வருமானம் மற்றும் செலவுக் குறியீட்டைப் பயன்படுத்தி K-Means மூலம் வாடிக்கையாளர்களைக் குழுவாக்குதல்.">Apply K-Means clustering to group customers using age, annual income and spending score.</p></div>
+        <div class="method-card"><span>03</span><h3 data-en="Methodology" data-ta="செயல்முறை">Methodology</h3><p data-en="Load CSV → validate and clean values → StandardScaler → K-Means (k=5) → visualize and interpret." data-ta="CSV ஏற்றுதல் → தரவைச் சரிபார்த்தல் → StandardScaler → K-Means (k=5) → காட்சிப்படுத்தல் மற்றும் விளக்கம்.">Load CSV → validate and clean values → StandardScaler → K-Means (k=5) → visualize and interpret.</p></div>
+        <div class="method-card"><span>04</span><h3 data-en="Applications" data-ta="பயன்பாடுகள்">Applications</h3><p data-en="Customer understanding, campaign planning, service personalization and market research." data-ta="வாடிக்கையாளர் புரிதல், விளம்பரத் திட்டமிடல், தனிப்பயன் சேவை மற்றும் சந்தை ஆய்வு.">Customer understanding, campaign planning, service personalization and market research.</p></div>
+      </div>
+      <div class="tech-row"><span>PYTHON</span><span>FLASK</span><span>PANDAS</span><span>NUMPY</span><span>SCIKIT-LEARN</span><span>CHART.JS</span><span>HTML · CSS · JS</span></div>
+    </section>
+
+    <section class="section admin-section" id="admin">
+      <div class="admin-box"><div><div class="eyebrow">04 / INSTITUTION PORTAL</div><h2 data-en="Institution administration" data-ta="நிறுவன நிர்வாகம்">Institution administration</h2><p class="institution">Tamil Nadu Engineering College</p><p data-en="Administrator access to the latest dataset upload metadata and project overview." data-ta="சமீபத்திய தரவுத்தொகுப்பு பதிவேற்ற விவரங்கள் மற்றும் திட்டக் கண்ணோட்டத்தை நிர்வாகி பார்வையிடலாம்.">Administrator access to the latest dataset upload metadata and project overview.</p></div>
+        <form id="adminForm" class="login-form"><label for="adminUser" data-en="Username" data-ta="பயனர் பெயர்">Username</label><input id="adminUser" autocomplete="username" required placeholder="Admin username"><label for="adminPass" data-en="Password" data-ta="கடவுச்சொல்">Password</label><input id="adminPass" type="password" autocomplete="current-password" required placeholder="Password"><button class="btn primary" type="submit" data-en="Administrator login" data-ta="நிர்வாகி உள்நுழைவு">Administrator login</button><div id="adminStatus" class="status" role="status"></div></form>
+      </div>
+      <div id="adminPanel" class="table-card hidden"><div class="card-heading"><h3 data-en="Admin overview" data-ta="நிர்வாகி கண்ணோட்டம்">Admin overview</h3><button id="logoutBtn" class="btn secondary small" data-en="Log out" data-ta="வெளியேறு">Log out</button></div><pre id="adminData"></pre></div>
+    </section>
+
+    <section class="section contact-section" id="contact"><div class="contact-card"><div><div class="eyebrow">05 / CONTACT</div><h2 data-en="College mini project" data-ta="கல்லூரி சிறு திட்டம்">College mini project</h2><p class="institution">Tamil Nadu Engineering College</p><p data-en="Customer Segmentation System Using K-Means Clustering" data-ta="K-Means குழுவாக்கத்தைப் பயன்படுத்திய வாடிக்கையாளர் பிரிவு அமைப்பு">Customer Segmentation System Using K-Means Clustering</p></div><div class="contact-details"><span data-en="Student name" data-ta="மாணவர் பெயர்">Student name</span><strong>[Add your name]</strong><span data-en="Department" data-ta="துறை">Department</span><strong>[Add your department]</strong><span data-en="Contact" data-ta="தொடர்பு">Contact</span><strong>[Add your contact details]</strong></div></div></section>
+  </main>
+  <footer><span>© 2026 CustomerAI · AI Mini Project</span><span data-en="Built with Python, Flask and K-Means" data-ta="Python, Flask மற்றும் K-Means மூலம் உருவாக்கப்பட்டது">Built with Python, Flask and K-Means</span></footer>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
